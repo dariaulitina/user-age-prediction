@@ -1,0 +1,15 @@
+numba>=0.59.0
+numpy>=1.23.5,<1.27.0
+pandas>=2.2.3
+scikit-learn==1.5.2
+mlxtend>=0.23.3
+category_encoders>=2.6.3
+matplotlib>=3.9.2
+seaborn>=0.13.2
+phik>=0.12.5
+joblib>=1.4.2
+python-dateutil>=2.9.0
+pytz>=2024.2
+tzdata>=2024.2
+jupyter>=1.1.1
+ipykernel>=6.29.5
